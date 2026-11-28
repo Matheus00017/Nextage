@@ -1,0 +1,48 @@
+.slide-container {
+    position: relative; 
+    width: 100%;
+    margin: 20px auto;
+    overflow: hidden;
+    border-radius: 16px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.imagens {
+    max-width: 1400px;
+    max-height: 1500px;
+}
+
+.Carrossel {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+}
+
+.Carrossel img {
+    width: 100%;
+    flex-shrink: 0;
+    height: auto;          
+    object-fit: contain;   
+}
+
+button.prev,
+button.next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    font-size: 18px;
+    border-radius: 5px;
+    z-index: 2;
+}
+
+button.prev { left: 10px; }
+button.next { right: 10px; }
+
+button.prev:hover,
+button.next:hover {
+    background-color: rgba(82, 82, 148, 0.8);
+}
