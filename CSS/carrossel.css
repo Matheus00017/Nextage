@@ -8,8 +8,8 @@
 }
 
 .imagens {
-    max-width: 1400px;
-    max-height: 1500px;
+    max-width: auto;
+    max-height: auto;
 }
 
 .Carrossel {
