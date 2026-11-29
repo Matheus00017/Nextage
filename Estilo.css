@@ -46,14 +46,13 @@ nav {
 
 .nav-list li a {
     display: block;
-    padding: 10px 28px;
+    padding: 10px 20px;
     background-color: rgba(15, 25, 50, 0.75);
     color: #fff;
-    font-size: 18px;
+    font-size: 20px;
     font-style: unset;
     text-decoration: none;
     border-radius: 14px;
-    font-size: 25px;
     font-family: Arial, sans-serif;
     transition: background-color 0.3s ease, transform 0.3s ease;
 }
@@ -83,7 +82,8 @@ nav {
     top: 50%;
     transform: translateY(-50%);
     display: flex;
-    flex-direction: column;   
+    flex-direction: row;   
+    gap: 10px;
     align-items: center;
     text-decoration: none;
     transition: opacity 0.25s ease, transform 0.3s ease;
@@ -98,7 +98,7 @@ nav {
 .login-text {
     right: 160px;
     color: #ffffff;
-    font-size: 14px;
+    font-size: 22px;
     font-family: Arial, sans-serif;
 }
 
